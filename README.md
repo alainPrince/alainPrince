@@ -1,10 +1,20 @@
-- 👋 Hi, I’m @alainPrince
-- 👀 I’m interested in frontend and backend development of web design
-- 🌱 I’m currently learning php js and other related language as well as some framework
-- 💞️ I’m looking to collaborate on for that language mentioned above
-- 📫 How to reach me through this gmail alprince18k@gmail.com
+Hi there 👋, I'm Alain Prince
 
-<!---
-alainPrince/alainPrince is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🎓 IT Student | 💻 Frontend Developer
+
+🚀 About Me
+🌱 I’m currently learning and improving my full-stack skills
+💡 Passionate about building clean and responsive web applications
+🎯 Goal: Become a professional software developer
+🛠️ Tech Stack
+💻 Frontend
+HTML
+CSS
+JavaScript
+React
+Bootstrap
+Sass
+⚙️ Backend & Database
+PHP
+MySQL
+MongoDB
