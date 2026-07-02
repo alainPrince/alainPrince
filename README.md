@@ -1,6 +1,6 @@
 Hi there 👋, I'm Alain Prince
 
-🎓 IT Student | 💻 Frontend Developer
+🎓 IT | 💻 Software Engineer
 
 🚀 About Me
 🌱 I’m currently learning and improving my full-stack skills
@@ -9,12 +9,13 @@ Hi there 👋, I'm Alain Prince
 🛠️ Tech Stack
 💻 Frontend
 HTML
-CSS
+Tailwind & shdcn component
 JavaScript
 React
 Bootstrap
 Sass
-⚙️ Backend & Database
+⚙️ Backend & Database & Programming 
 PHP
 MySQL
+Python 
 MongoDB
